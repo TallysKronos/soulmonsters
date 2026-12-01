@@ -17,7 +17,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,11 +25,12 @@
 <header class="top">
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Soulmonsters Bolso, início">
-      <span class="emblem"><img src="img/mon-azulim.webp" alt="" width="42" height="42"></span>
-      <span class="wordmark"><b>Soulmonsters</b><i>Bolso</i></span>
+      <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
+      <span class="logo-tag">Bolso</span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#trailer">Trailer</a>
       <a href="#novidades">Novidades</a>
       <a href="#jogo">O jogo</a>
       <a href="#arenas">Arenas</a>
@@ -48,12 +49,13 @@
       <!-- Destaque 1: a fazenda -->
       <article class="slide on" id="slide-fazenda" role="tabpanel" aria-labelledby="tab-fazenda" style="--bg-slide: radial-gradient(ellipse at 72% 40%, #4d63d6 0, #26307a 40%, #12153a 75%, #0b0d26)">
         <div class="copy">
+          <img class="hero-logo" src="img/logo-grande.webp" alt="SoulMonsters" width="1100" height="345">
           <span class="kicker"><span>Em breve na Google Play</span></span>
           <h1>Os monstros moram no seu <em>bolso</em></h1>
           <p>Choque o ovo, cuide de cada um na fazenda e veja ele crescer, evoluir e ganhar um jeito só dele.</p>
           <div class="btns">
             <a class="btn" href="#testar">Quero testar</a>
-            <a class="btn ghost" href="#jogo">Ver o jogo</a>
+            <a class="btn ghost play" href="#trailer"><i aria-hidden="true"></i>Ver o trailer</a>
           </div>
         </div>
         <div class="scene" aria-hidden="true">
@@ -150,6 +152,32 @@
       <button type="button" role="tab" id="tab-caverna" aria-controls="slide-caverna" aria-selected="false"><span>Caverna</span></button>
       <button type="button" role="tab" id="tab-amigos" aria-controls="slide-amigos" aria-selected="false"><span>Com amigos</span></button>
       <button class="arrow" type="button" data-step="1" aria-label="Próximo destaque"><span>›</span></button>
+    </div>
+  </section>
+
+  <section id="trailer" class="trailer">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="eyebrow">Assista</p><h2 class="title">O trailer</h2></div>
+        <p>Um vínculo, um rival e a primeira evolução. Trinta segundos de SoulMonsters.</p>
+      </div>
+      <div class="screen">
+        <span class="burst" aria-hidden="true">Novo!</span>
+        <div class="screen-frame">
+          <video id="trailer-video" src="video/trailer.mp4" poster="video/capa-trailer.jpg" preload="none" playsinline controls></video>
+          <button class="big-play" type="button" aria-label="Assistir ao trailer"><i aria-hidden="true"></i><span>Assistir</span></button>
+        </div>
+      </div>
+
+      <h3 class="page-title">A história em quadrinhos</h3>
+      <div class="comic-page">
+        <figure class="panel p1"><img src="img/quadro-herois.webp" alt="Ela e o parceiro ainda filhote, lado a lado" loading="lazy"></figure>
+        <figure class="panel p2"><img src="img/quadro-vs.webp" alt="Os dois filhotes frente a frente com um VS entre eles" loading="lazy"><figcaption>Até que um rival apareceu.</figcaption></figure>
+        <figure class="panel p3"><img src="img/quadro-rival.webp" alt="A forma gigante do rival rugindo sobre a cidade" loading="lazy"><figcaption>E ele evoluiu primeiro.</figcaption></figure>
+        <figure class="panel p4"><img src="img/quadro-agora.webp" alt="Ela grita Agora com o braço erguido" loading="lazy"><figcaption>O vínculo despertou.</figcaption></figure>
+        <figure class="panel p5"><img src="img/quadro-evolucao.webp" alt="O parceiro dela evoluindo entre raios" loading="lazy"><figcaption>A primeira evolução.</figcaption></figure>
+        <figure class="panel p6"><img src="img/quadro-juntos.webp" alt="Ela ao lado da forma evoluída ao pôr do sol" loading="lazy"></figure>
+      </div>
     </div>
   </section>
 
@@ -314,8 +342,8 @@
   <div class="bunting" aria-hidden="true"></div>
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Soulmonsters Bolso, início">
-      <span class="emblem"><img src="img/mon-azulim.webp" alt="" width="42" height="42"></span>
-      <span class="wordmark"><b>Soulmonsters</b><i>Bolso</i></span>
+      <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
+      <span class="logo-tag">Bolso</span>
     </a>
     <nav aria-label="Rodapé">
       <a href="index.html#novidades">Novidades</a>

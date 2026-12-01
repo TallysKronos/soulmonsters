@@ -83,6 +83,23 @@
   }
   if (slides.length) { show(0, true); start(); }
 
+  // Trailer: o botão grande toca com som; o link da vitrine desce até ele e já toca.
+  var video = document.getElementById("trailer-video");
+  var bigPlay = document.querySelector(".big-play");
+  if (video && bigPlay) {
+    var play = function () {
+      bigPlay.hidden = true;
+      var p = video.play();
+      if (p && p.catch) p.catch(function () { bigPlay.hidden = false; });
+    };
+    bigPlay.addEventListener("click", play);
+    video.addEventListener("play", function () { bigPlay.hidden = true; });
+    video.addEventListener("ended", function () { bigPlay.hidden = false; });
+    document.querySelectorAll('a[href="#trailer"].play').forEach(function (a) {
+      a.addEventListener("click", function () { setTimeout(play, 450); });
+    });
+  }
+
   // Dex: dois adultos de cada elemento.
   var mons = [
     ["auriflama", "Auriflama", "fogo", "Fogo"], ["cidraco", "Cidraco", "fogo", "Fogo"],
