@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soulmonsters Bolso</title>
+<meta name="description" content="Crie, cuide, treine e leve seus Soulmonsters para lutar em arenas que mudam a batalha. Jogo para Android.">
+<meta property="og:title" content="Soulmonsters Bolso">
+<meta property="og:description" content="Os monstros moram no seu bolso. Cuide, treine e lute em arenas que lutam junto.">
+<meta property="og:image" content="img/mon-auriflama.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Soulmonsters Bolso, início">
+      <img src="img/icone.png" alt="" width="42" height="42">
+      <b>Soulmonsters<span>Bolso</span></b>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#novidades">Novidades</a>
+      <a href="#jogo">O jogo</a>
+      <a href="#arenas">Arenas</a>
+      <a href="#monstros">Monstros</a>
+      <a href="suporte.html">Suporte</a>
+    </nav>
+  </div>
+  <div class="fabric" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section class="hero" aria-roledescription="carrossel" aria-label="Destaques" style="padding:0">
+    <div class="slides">
+      <article class="slide on" style="--bg-slide: radial-gradient(circle at 75% 45%, #3a4bb8, #1d2147 55%, #0b0d26)" aria-label="1 de 3">
+        <div class="copy">
+          <span class="kicker"><span>Em breve na Google Play</span></span>
+          <h1>Os monstros moram no seu <em>bolso</em></h1>
+          <p>Choque o ovo, cuide de cada um na fazenda e veja ele crescer, evoluir e ganhar um jeito só dele.</p>
+          <div class="btns">
+            <a class="btn" href="#baixar">Quero jogar</a>
+            <a class="btn ghost" href="#jogo">Conhecer</a>
+          </div>
+        </div>
+        <div class="art">
+          <div class="trio">
+            <img class="a" src="img/mon-auriflama.webp" alt="Auriflama, Soulmonster de fogo">
+            <img class="b" src="img/mon-azulim.webp" alt="Azulim, Soulmonster de vento">
+            <img class="c" src="img/mon-farpim.webp" alt="Farpim, Soulmonster de gelo">
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" style="--bg-slide: radial-gradient(circle at 75% 45%, #6b3fb0, #2b1d5c 55%, #0b0d26)" aria-label="2 de 3">
+        <div class="copy">
+          <span class="kicker"><span>Nova arena</span></span>
+          <h2>Caverna de <em>Cristal</em></h2>
+          <p>Aqui o cenário luta junto. Quem treinou Espírito derruba estalactites no rival, o mais forte arremessa pedras e os cogumelos devolvem energia.</p>
+          <div class="btns"><a class="btn" href="#arenas">Ver as arenas</a></div>
+        </div>
+        <div class="art"><div class="phone"><img src="img/tela-caverna.webp" alt="Luta na Caverna de Cristal, com estalactites, pedras e cogumelos"></div></div>
+      </article>
+
+      <article class="slide" style="--bg-slide: radial-gradient(circle at 75% 45%, #c2402f, #5a1d2a 55%, #0b0d26)" aria-label="3 de 3">
+        <div class="copy">
+          <span class="kicker"><span>Com os amigos</span></span>
+          <h2>Encoste e <em>lute</em></h2>
+          <p>Aproxime os celulares para lutar ou chocar um ovo juntos. Sem internet, sem conta, sem complicação.</p>
+          <div class="btns"><a class="btn" href="#jogo">Como funciona</a></div>
+        </div>
+        <div class="art">
+          <div class="trio">
+            <img class="a" src="img/mon-alvaneve.webp" alt="Alvaneve, Soulmonster de gelo">
+            <img class="b" src="img/mon-anaconda-baby.webp" alt="Anaconda do retrato, Soulmonster de natureza">
+            <img class="c" src="img/mon-torvargo-young.webp" alt="Torvargo, Soulmonster de sombra">
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="dots" role="group" aria-label="Escolher destaque">
+      <button type="button" aria-label="Destaque 1" aria-current="true"></button>
+      <button type="button" aria-label="Destaque 2"></button>
+      <button type="button" aria-label="Destaque 3"></button>
+    </div>
+  </section>
+
+  <section id="novidades" class="stripes">
+    <div class="wrap">
+      <h2 class="title">Novidades</h2>
+      <p class="lede">O que mudou no jogo.</p>
+      <div class="news">
+        <div class="facet"><div class="face"><time datetime="2026-11-30">30.11.2026</time><span class="tag red">Arena</span><strong>Caverna de Cristal: a primeira arena em que o cenário entra na luta</strong></div></div>
+        <div class="facet"><div class="face"><time datetime="2026-11-30">30.11.2026</time><span class="tag">Visual</span><strong>Mundo isométrico: fazenda, quarto e arenas ganharam profundidade</strong></div></div>
+        <div class="facet"><div class="face"><time datetime="2026-11-30">30.11.2026</time><span class="tag sky">Treino</span><strong>Treinos reequilibrados: cada atributo brilha num tipo de arena</strong></div></div>
+        <div class="facet"><div class="face"><time datetime="2026-11-30">30.11.2026</time><span class="tag">Fazenda</span><strong>Visitas com presente e diário de fotos</strong></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jogo">
+    <div class="wrap">
+      <h2 class="title">O jogo</h2>
+      <p class="lede">Um bichinho virtual com batalhas de verdade. Tudo se ganha jogando: sem anúncios e sem compras.</p>
+      <div class="features">
+        <div class="feature">
+          <div>
+            <h3>Cuide <span>do seu jeito</span></h3>
+            <p>Comida, carinho e banho com o dedo. Cada um tem a comida preferida e o lugar onde ama um cafuné.</p>
+            <ul>
+              <li>Quarto para cuidar de perto</li>
+              <li>Ele avisa quando está com fome, sono ou sujo</li>
+              <li>Toca aqui quando ele pede</li>
+            </ul>
+          </div>
+          <div class="shot"><div class="phone"><img src="img/tela-cuidar.webp" alt="Tela de cuidados do Soulmonster no quarto" loading="lazy"></div></div>
+        </div>
+        <div class="feature">
+          <div>
+            <h3>Monte a <span>fazenda</span></h3>
+            <p>Escolha os biomas, espalhe os aparelhos de treino e veja todos passeando. Eles usam os aparelhos sozinhos quando dá vontade.</p>
+            <ul>
+              <li>Até quatro fazendas com dois biomas cada</li>
+              <li>Horta para plantar frutas</li>
+              <li>Visitas que trazem presentes</li>
+            </ul>
+          </div>
+          <div class="shot"><div class="phone"><img src="img/tela-fazenda.webp" alt="Fazenda isométrica com Soulmonsters e aparelhos de treino" loading="lazy"></div></div>
+        </div>
+        <div class="feature">
+          <div>
+            <h3>Evolua e <span>complete a Dex</span></h3>
+            <p>Centenas de formas. A evolução depende do que você treina, então dois do mesmo bicho podem virar coisas bem diferentes.</p>
+          </div>
+          <div class="shot"><div class="phone"><img src="img/tela-dex.webp" alt="Dex com as formas descobertas" loading="lazy"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="arenas" class="band-navy">
+    <div class="wrap">
+      <h2 class="title">Arenas</h2>
+      <p class="lede">Você não dá ordem de golpe: anima seus parceiros e grita "Olha ali!" na hora certa. O que cada um treinou decide onde ele brilha.</p>
+      <div class="drills">
+        <div class="facet drill"><div class="face"><i style="--c:#e8443a"></i><b>Força</b><span>Arremessa pedras e acerta mais forte</span></div></div>
+        <div class="facet drill"><div class="face"><i style="--c:#5be35b"></i><b>Fôlego</b><span>Aguenta mais tempo de pé</span></div></div>
+        <div class="facet drill"><div class="face"><i style="--c:#8a6244"></i><b>Guarda</b><span>Usa as pedras como cobertura</span></div></div>
+        <div class="facet drill"><div class="face"><i style="--c:#37a8ff"></i><b>Agilidade</b><span>Ataca primeiro e escapa das quedas</span></div></div>
+        <div class="facet drill"><div class="face"><i style="--c:#b36bff"></i><b>Espírito</b><span>Percebe a hora certa das estalactites</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="monstros" class="stripes">
+    <div class="wrap">
+      <h2 class="title">Monstros</h2>
+      <p class="lede">Nove elementos, cada um com uma habilidade e um supremo. Alguns dos que você vai encontrar:</p>
+      <div class="dex">
+        <div class="facet mon"><div class="face" style="--el:#bfe9e0"><img src="img/mon-azulim.webp" alt="" loading="lazy"><div><b>Azulim</b><small>Vento</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#cfe6f7"><img src="img/mon-farpim.webp" alt="" loading="lazy"><div><b>Farpim</b><small>Gelo</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#d6ecb0"><img src="img/mon-anaconda-baby.webp" alt="" loading="lazy"><div><b>Anaconda</b><small>Natureza</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#ffd2b0"><img src="img/mon-auriflama.webp" alt="" loading="lazy"><div><b>Auriflama</b><small>Fogo</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#cfe6f7"><img src="img/mon-alvaneve.webp" alt="" loading="lazy"><div><b>Alvaneve</b><small>Gelo</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#ddd0ef"><img src="img/mon-torvargo-young.webp" alt="" loading="lazy"><div><b>Torvargo</b><small>Sombra</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#c4dcff"><img src="img/mon-abissolume.webp" alt="" loading="lazy"><div><b>Abissolume</b><small>Água</small></div></div></div>
+        <div class="facet mon"><div class="face" style="--el:#cfe6f7"><img src="img/mon-abrineve.webp" alt="" loading="lazy"><div><b>Abrineve</b><small>Gelo</small></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="baixar" class="cta">
+    <div class="wrap">
+      <div class="facet"><div class="face">
+        <h2>Em breve na Google Play</h2>
+        <p>Estamos nos últimos testes. Para Android 8 ou mais novo; o NFC é usado para jogar com amigos.</p>
+        <div class="btns">
+          <a class="btn" href="suporte.html">Dúvidas e suporte</a>
+          <a class="btn ghost" href="privacidade.html">Privacidade</a>
+        </div>
+      </div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fabric" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav aria-label="Rodapé">
+      <a href="index.html">Início</a>
+      <a href="suporte.html">Suporte</a>
+      <a href="privacidade.html">Privacidade</a>
+    </nav>
+    <p>© 2026 Soulmonsters Bolso · Tallys Roberto de Carvalho Pinto</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
