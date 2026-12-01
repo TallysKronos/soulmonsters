@@ -3,214 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Soulmonsters Bolso</title>
-<meta name="description" content="Crie, cuide, treine e leve seus Soulmonsters para lutar em arenas que lutam junto. Jogo para Android.">
+<title>SoulMonsters Bolso</title>
+<meta name="description" content="Bichinho virtual de batalha para Android: cuide, treine e evolua Soulmonsters que vivem no seu celular. Arenas que lutam junto e lutas com amigos por NFC.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Soulmonsters Bolso">
-<meta property="og:description" content="Os monstros moram no seu bolso. Cuide, treine e lute em arenas que lutam junto.">
+<meta property="og:title" content="SoulMonsters Bolso">
+<meta property="og:description" content="Seu monstro mora no seu celular. Cuide, treine, evolua e lute.">
 <meta property="og:url" content="https://tallyskronos.github.io/soulmonsters/">
 <meta property="og:image" content="https://tallyskronos.github.io/soulmonsters/img/compartilhar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d2147">
+<meta name="theme-color" content="#030817">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
-  <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Soulmonsters Bolso, início">
-      <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
-      <span class="logo-tag">Bolso</span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav class="nav" id="menu" aria-label="Principal">
-      <a href="#trailer">Trailer</a>
-      <a href="#novidades">Novidades</a>
-      <a href="#jogo">O jogo</a>
-      <a href="#arenas">Arenas</a>
-      <a href="#monstros">Monstros</a>
-      <a href="suporte.html">Suporte</a>
-      <a class="nav-cta" href="#testar">Quero testar</a>
-    </nav>
-    <div class="scrim" aria-hidden="true"></div>
-  </div>
-  <div class="bunting" aria-hidden="true"></div>
+  <div class="plate"><div class="in">
+    <div class="row">
+      <a class="logo" href="index.html" aria-label="SoulMonsters Bolso, início">
+        <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
+        <span class="logo-tag">BOLSO</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#trailer">Trailer</a>
+        <a href="#jogo">O jogo</a>
+        <a href="#arenas">Arenas</a>
+        <a href="#monstros">Monstros</a>
+        <a href="#novidades">Novidades</a>
+        <a href="suporte.html">Suporte</a>
+        <a class="btn nav-cta" href="#testar">Quero testar</a>
+      </nav>
+    </div>
+  </div></div>
+  <div class="scrim" aria-hidden="true"></div>
 </header>
 
 <main>
-  <section class="hero" aria-label="Destaques" style="padding:0">
-    <div id="slides">
-      <!-- Destaque 1: a fazenda -->
-      <article class="slide on" id="slide-fazenda" role="tabpanel" aria-labelledby="tab-fazenda" style="--bg-slide: radial-gradient(ellipse at 72% 40%, #4d63d6 0, #26307a 40%, #12153a 75%, #0b0d26)">
-        <div class="copy">
-          <img class="hero-logo" src="img/logo-grande.webp" alt="SoulMonsters" width="1100" height="345">
-          <span class="kicker"><span>Em breve na Google Play</span></span>
-          <h1>Os monstros moram no seu <em>bolso</em></h1>
-          <p>Choque o ovo, cuide de cada um na fazenda e veja ele crescer, evoluir e ganhar um jeito só dele.</p>
-          <div class="btns">
-            <a class="btn" href="#testar">Quero testar</a>
-            <a class="btn ghost play" href="#trailer"><i aria-hidden="true"></i>Ver o trailer</a>
-          </div>
-        </div>
-        <div class="scene" aria-hidden="true">
-          <svg viewBox="0 0 600 500">
-            <defs>
-              <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fdc5e"/><stop offset="1" stop-color="#6fbf45"/></linearGradient>
-              <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfefff"/><stop offset="1" stop-color="#bfefff" stop-opacity="0"/></linearGradient>
-              <pattern id="tiles" width="50" height="25" patternUnits="userSpaceOnUse"><path d="M0 12.5 L25 0 L50 12.5 L25 25 Z" fill="none" stroke="#5aa83a" stroke-width="1.2" opacity=".55"/></pattern>
-              <clipPath id="top1"><path d="M300 135 L550 260 L300 385 L50 260 Z"/></clipPath>
-            </defs>
-            <g fill="#fff" opacity=".13"><ellipse cx="80" cy="90" rx="70" ry="16"/><ellipse cx="520" cy="60" rx="60" ry="13"/><ellipse cx="540" cy="420" rx="80" ry="18"/></g>
-            <g stroke="#17111f" stroke-width="3" stroke-linejoin="round">
-              <path d="M70 120 L110 100 L150 120 L110 140 Z" fill="#8ccf55"/><path d="M70 120 L110 140 L110 160 L80 140 Z" fill="#6b4630"/>
-              <path d="M480 150 L515 133 L550 150 L515 167 Z" fill="#8ccf55"/><path d="M515 167 L550 150 L540 170 L515 182 Z" fill="#4f3322"/>
-              <path d="M70 300 L300 430 L530 300 L470 390 L390 455 L300 495 L210 455 L130 390 Z" fill="#4f3322"/>
-              <path d="M50 260 L300 385 L300 441 L50 316 Z" fill="#7a4f2e"/>
-              <path d="M300 385 L550 260 L550 316 L300 441 Z" fill="#5e3b22"/>
-              <path d="M50 260 L300 385 L550 260 L550 272 L300 397 L50 272 Z" fill="#5aa83a"/>
-              <path d="M300 135 L550 260 L300 385 L50 260 Z" fill="url(#grass)"/>
-            </g>
-            <rect x="40" y="130" width="520" height="260" fill="url(#tiles)" clip-path="url(#top1)"/>
-            <path d="M300 135 L550 260 L300 385 L50 260 Z" fill="none" stroke="#17111f" stroke-width="3.5" stroke-linejoin="round"/>
-            <rect x="476" y="300" width="34" height="200" fill="url(#fall)" opacity=".85"/>
-            <path d="M478 300 L508 285 L508 310 L478 325 Z" fill="#7fd3ff" stroke="#17111f" stroke-width="2"/>
-            <g stroke="#17111f" stroke-width="3" fill="#e8b06a" stroke-linecap="round">
-              <path d="M70 250 L300 135 L530 250" fill="none" stroke="#17111f" stroke-width="7"/>
-              <path d="M70 250 L300 135 L530 250" fill="none" stroke="#d89a55" stroke-width="3.5"/>
-              <path d="M70 236 L300 121 L530 236" fill="none" stroke="#17111f" stroke-width="7"/>
-              <path d="M70 236 L300 121 L530 236" fill="none" stroke="#d89a55" stroke-width="3.5"/>
-              <rect x="66" y="226" width="9" height="30"/><rect x="180" y="169" width="9" height="30"/><rect x="296" y="111" width="9" height="30"/><rect x="411" y="169" width="9" height="30"/><rect x="526" y="226" width="9" height="30"/>
-            </g>
-            <g stroke="#17111f" stroke-width="3">
-              <rect x="122" y="212" width="12" height="30" fill="#7a4f2e"/>
-              <circle cx="128" cy="196" r="30" fill="#4f9a3a"/><circle cx="116" cy="188" r="10" fill="#6fc04a" stroke="none"/>
-            </g>
-          </svg>
-          <span class="shadow" style="left:22%;top:67%;width:18%"></span>
-          <span class="shadow" style="left:58%;top:69%;width:18%"></span>
-          <span class="shadow" style="left:38%;top:80%;width:16%"></span>
-          <img class="mon bob d1" src="img/mon-azulim.webp" alt="" style="left:18%;top:38%;width:26%">
-          <img class="mon bob d2" src="img/mon-farpim.webp" alt="" style="left:55%;top:40%;width:24%">
-          <img class="mon bob" src="img/mon-anaconda-baby.webp" alt="" style="left:36%;top:56%;width:20%">
-          <img class="mon bob d1" src="img/mon-auriflama.webp" alt="" style="left:33%;top:-6%;width:34%">
-        </div>
-      </article>
-
-      <!-- Destaque 2: a Caverna -->
-      <article class="slide" id="slide-caverna" role="tabpanel" aria-labelledby="tab-caverna" hidden style="--bg-slide: radial-gradient(ellipse at 70% 40%, #7a4bd0 0, #3b2483 40%, #1c1545 75%, #0b0d26)">
-        <div class="copy">
-          <span class="kicker"><span>Nova arena</span></span>
-          <h2>Caverna de <em>Cristal</em></h2>
-          <p>Aqui o cenário luta junto. Quem treinou Espírito derruba a estalactite na hora certa, o mais forte arremessa pedras e os cogumelos devolvem energia.</p>
-          <div class="btns"><a class="btn" href="#arenas">Ver as arenas</a></div>
-        </div>
-        <div class="scene cave-scene" aria-hidden="true"></div>
-      </article>
-
-      <!-- Destaque 3: com os amigos -->
-      <article class="slide" id="slide-amigos" role="tabpanel" aria-labelledby="tab-amigos" hidden style="--bg-slide: radial-gradient(ellipse at 70% 40%, #e05a3c 0, #8a2a37 42%, #3a1430 75%, #0b0d26)">
-        <div class="copy">
-          <span class="kicker"><span>Com os amigos</span></span>
-          <h2>Encoste e <em>lute</em></h2>
-          <p>Aproxime os celulares para lutar ou chocar um ovo juntos. Funciona sem internet, sem conta e sem cadastro.</p>
-          <div class="btns"><a class="btn" href="suporte.html">Como funciona</a></div>
-        </div>
-        <div class="scene" aria-hidden="true">
-          <svg viewBox="0 0 600 500">
-            <defs>
-              <clipPath id="scr1"><rect x="0" y="0" width="150" height="290" rx="14"/></clipPath>
-              <clipPath id="scr2"><rect x="0" y="0" width="150" height="290" rx="14"/></clipPath>
-            </defs>
-            <g transform="translate(120 110) rotate(-12)">
-              <rect x="-10" y="-10" width="170" height="310" rx="24" fill="#17111f"/>
-              <image href="img/cena-toque.webp" width="150" height="290" preserveAspectRatio="xMidYMid slice" clip-path="url(#scr1)"/>
-            </g>
-            <g transform="translate(330 70) rotate(12)">
-              <rect x="-10" y="-10" width="170" height="310" rx="24" fill="#17111f"/>
-              <image href="img/cena-caverna.webp" width="150" height="290" preserveAspectRatio="xMidYMid slice" clip-path="url(#scr2)"/>
-            </g>
-            <g class="waves" transform="translate(38 0)" fill="none" stroke="#ffe066" stroke-width="7" stroke-linecap="round">
-              <path d="M285 210 Q300 230 285 250"/>
-              <path d="M270 195 Q296 230 270 265"/>
-              <path d="M255 180 Q292 230 255 280"/>
-            </g>
-          </svg>
-          <img class="mon bob" src="img/mon-azulim.webp" alt="" style="left:4%;top:62%;width:26%">
-          <img class="mon bob d2" src="img/mon-farpim.webp" alt="" style="left:70%;top:64%;width:25%">
-        </div>
-      </article>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Escolher destaque">
-      <button class="arrow" type="button" data-step="-1" aria-label="Destaque anterior"><span>‹</span></button>
-      <button type="button" role="tab" id="tab-fazenda" aria-controls="slide-fazenda" aria-selected="true"><span>Fazenda</span></button>
-      <button type="button" role="tab" id="tab-caverna" aria-controls="slide-caverna" aria-selected="false"><span>Caverna</span></button>
-      <button type="button" role="tab" id="tab-amigos" aria-controls="slide-amigos" aria-selected="false"><span>Com amigos</span></button>
-      <button class="arrow" type="button" data-step="1" aria-label="Próximo destaque"><span>›</span></button>
-    </div>
-  </section>
-
-  <section id="trailer" class="trailer">
+  <section class="open" aria-label="SoulMonsters Bolso">
+    <div class="bg" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="head">
-        <div><p class="eyebrow">Assista</p><h2 class="title">O trailer</h2></div>
-        <p>Um vínculo, um rival e a primeira evolução. Trinta segundos de SoulMonsters.</p>
-      </div>
-      <div class="screen">
-        <span class="burst" aria-hidden="true">Novo!</span>
-        <div class="screen-frame">
-          <video id="trailer-video" src="video/trailer.mp4" poster="video/capa-trailer.jpg" preload="none" playsinline controls></video>
-          <button class="big-play" type="button" aria-label="Assistir ao trailer"><i aria-hidden="true"></i><span>Assistir</span></button>
+      <div>
+        <p class="kicker">Bichinho virtual de batalha · Android</p>
+        <h1>Seu monstro mora <span class="grad">no seu celular</span></h1>
+        <p class="lead">Choque o ovo, cuide, treine e veja seu SoulMonster evoluir. Quando o vínculo fica forte, ele atravessa a tela para lutar.</p>
+        <div class="btns">
+          <a class="btn" href="#testar">Quero testar</a>
+          <a class="btn ghost play" href="#trailer"><i class="play" aria-hidden="true"></i>Ver trailer</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Em breve na Google Play</span>
+          <span class="chip">Sem anúncios</span>
+          <span class="chip">Sem compras</span>
+          <span class="chip">Amigos por NFC</span>
         </div>
       </div>
-
-      <h3 class="page-title">A história em quadrinhos</h3>
-      <div class="comic-page">
-        <figure class="panel p1"><img src="img/quadro-herois.webp" alt="Ela e o parceiro ainda filhote, lado a lado" loading="lazy"></figure>
-        <figure class="panel p2"><img src="img/quadro-vs.webp" alt="Os dois filhotes frente a frente com um VS entre eles" loading="lazy"><figcaption>Até que um rival apareceu.</figcaption></figure>
-        <figure class="panel p3"><img src="img/quadro-rival.webp" alt="A forma gigante do rival rugindo sobre a cidade" loading="lazy"><figcaption>E ele evoluiu primeiro.</figcaption></figure>
-        <figure class="panel p4"><img src="img/quadro-agora.webp" alt="Ela grita Agora com o braço erguido" loading="lazy"><figcaption>O vínculo despertou.</figcaption></figure>
-        <figure class="panel p5"><img src="img/quadro-evolucao.webp" alt="O parceiro dela evoluindo entre raios" loading="lazy"><figcaption>A primeira evolução.</figcaption></figure>
-        <figure class="panel p6"><img src="img/quadro-juntos.webp" alt="Ela ao lado da forma evoluída ao pôr do sol" loading="lazy"></figure>
+      <div class="summon">
+        <img class="mon3d" src="img/3d/019-veuprumo-4-adulto.webp" alt="Veuprumo adulto saindo da tela do celular">
+        <div class="status-card plate" aria-hidden="true"><div class="in">
+          <div class="name"><b>Veuprumo</b><span class="lv">NV 32</span></div>
+          <span class="chip el" style="--c:var(--el-gelo)">Gelo · adulto</span>
+          <div class="bar-row"><span>HP</span><div class="meter" style="--v:86%;--c:var(--hp)"><i></i></div></div>
+          <div class="bar-row"><span>EN</span><div class="meter" style="--v:64%;--c:var(--cyan)"><i></i></div></div>
+          <div class="bar-row"><span>XP</span><div class="meter" style="--v:41%;--c:var(--gold)"><i></i></div></div>
+        </div></div>
       </div>
     </div>
   </section>
 
-  <section id="novidades" class="stripes">
+  <section id="trailer">
     <div class="wrap">
       <div class="head">
-        <div><p class="eyebrow">Versão 0.5</p><h2 class="title">Novidades</h2></div>
-        <p>O que chegou na última atualização do jogo, de 30 de novembro de 2026.</p>
+        <div><p class="kicker">Trailer de estreia</p><h2>Um vínculo, um rival, <span class="grad">uma evolução</span></h2></div>
+        <p>Trinta segundos da história que todo jogador vive: começar pequeno, enfrentar um rival e evoluir.</p>
       </div>
-      <div class="news">
-        <a class="facet lead" href="#arenas"><div class="face">
-          <img src="img/cena-caverna.webp" alt="Luta na Caverna de Cristal com estalactites, pedra e cogumelos" loading="lazy">
-          <div class="body">
-            <span class="tag red">Arena</span>
-            <h3>Caverna de Cristal: o cenário entra na luta</h3>
-            <p>Estalactites, pedras e cogumelos mudam a batalha, e cada treino aproveita de um jeito. Grite "Olha ali!" na hora certa.</p>
-            <time datetime="2026-11-30">30 de novembro de 2026</time>
-          </div>
-        </div></a>
-        <div class="side">
-          <a class="facet" href="#jogo"><div class="face">
-            <img src="img/cena-fazenda.webp" alt="" loading="lazy">
-            <div class="body"><span class="tag">Visual</span><h3>Mundo isométrico</h3><p>Fazenda, quarto e arenas ganharam profundidade.</p></div>
-          </div></a>
-          <a class="facet" href="#arenas"><div class="face">
-            <img src="img/cena-treino.webp" alt="" loading="lazy">
-            <div class="body"><span class="tag sky">Treino</span><h3>Treinos reequilibrados</h3><p>Cada atributo brilha num tipo de arena.</p></div>
-          </div></a>
-          <a class="facet" href="#jogo"><div class="face">
-            <img src="img/cena-visita.webp" alt="" loading="lazy">
-            <div class="body"><span class="tag green">Fazenda</span><h3>Visitas com presente</h3><p>Receba visitas e guarde as fotos no diário.</p></div>
-          </div></a>
-        </div>
+      <div class="screen hud">
+        <div class="plate"><div class="in">
+          <video id="trailer-video" src="video/trailer.mp4" poster="video/capa-trailer-tech.jpg" preload="none" playsinline controls></video>
+        </div></div>
+        <button class="big-play" type="button" aria-label="Assistir ao trailer"><i aria-hidden="true"></i><span>Assistir</span></button>
+      </div>
+      <div class="scenes">
+        <figure><img src="img/quadro-herois.webp" alt="Ela e o parceiro filhote lado a lado" loading="lazy"><figcaption>O começo</figcaption></figure>
+        <figure><img src="img/quadro-vs.webp" alt="Os dois filhotes frente a frente" loading="lazy"><figcaption>O rival</figcaption></figure>
+        <figure><img src="img/quadro-rival.webp" alt="A forma gigante do rival" loading="lazy"><figcaption>A ameaça</figcaption></figure>
+        <figure><img src="img/quadro-agora.webp" alt="Ela grita Agora" loading="lazy"><figcaption>O vínculo</figcaption></figure>
+        <figure><img src="img/quadro-evolucao.webp" alt="O parceiro evoluindo entre raios" loading="lazy"><figcaption>A evolução</figcaption></figure>
+        <figure><img src="img/quadro-juntos.webp" alt="Os dois juntos ao pôr do sol" loading="lazy"><figcaption>Juntos</figcaption></figure>
       </div>
     </div>
   </section>
@@ -218,82 +102,92 @@
   <section id="jogo">
     <div class="wrap">
       <div class="head">
-        <div><p class="eyebrow">Um dia no Soulmonsters</p><h2 class="title">O jogo</h2></div>
-        <p>Um bichinho virtual com batalhas de verdade. Tudo se ganha jogando.</p>
+        <div><p class="kicker">Como se joga</p><h2>Cuide. Treine. <span class="grad">Evolua.</span></h2></div>
+        <p>Um dia no SoulMonsters Bolso. Tudo se ganha jogando, e o jogo funciona sem internet.</p>
       </div>
       <div class="loop">
-        <div class="facet step"><div class="face">
+        <div class="plate step"><div class="in">
           <img src="img/cena-quarto.webp" alt="Soulmonster no quarto recebendo comida" loading="lazy">
-          <div class="body"><h3>Cuide <span>de perto</span></h3><p>Comida, carinho e banho com o dedo. Cada um tem a comida preferida.</p></div>
+          <div class="body"><span class="tag">Cuidar</span><h3>Comida e carinho</h3><p>Com o dedo. Cada um tem a comida preferida e o lugar onde ama cafuné.</p></div>
         </div></div>
-        <div class="facet step"><div class="face">
-          <img src="img/cena-toque.webp" alt="Soulmonster pedindo um toca aqui" loading="lazy">
-          <div class="body"><h3>Brinque <span>junto</span></h3><p>Ele pede toca aqui, ama cafuné num lugar só dele e avisa quando precisa.</p></div>
+        <div class="plate step"><div class="in">
+          <img src="img/cena-toque.webp" alt="Soulmonster pedindo toca aqui" loading="lazy">
+          <div class="body"><span class="tag">Vínculo</span><h3>Toca aqui</h3><p>Ele pede atenção, avisa quando precisa e responde a quem cuida.</p></div>
         </div></div>
-        <div class="facet step"><div class="face">
-          <img src="img/cena-horta.webp" alt="Horta isométrica com canteiros" loading="lazy">
-          <div class="body"><h3>Plante <span>e monte</span></h3><p>Até quatro fazendas com biomas, aparelhos de treino e uma horta.</p></div>
+        <div class="plate step"><div class="in">
+          <img src="img/cena-horta.webp" alt="Horta isométrica" loading="lazy">
+          <div class="body"><span class="tag">Fazenda</span><h3>Monte seu mundo</h3><p>Fazendas com biomas, aparelhos de treino, horta e visitas.</p></div>
         </div></div>
-        <div class="facet step"><div class="face">
-          <div class="art-frame"><img src="img/mon-tecelao-da-aurora.webp" alt="Tecelão da Aurora, uma forma adulta de Luz" loading="lazy"></div>
-          <div class="body"><h3>Evolua <span>do seu jeito</span></h3><p>O treino decide a forma. Dois iguais podem virar monstros bem diferentes.</p></div>
+        <div class="plate step"><div class="in">
+          <div class="art3d"><img src="img/3d/029-seivastro-4-adulto.webp" alt="Seivastro adulto" loading="lazy"></div>
+          <div class="body"><span class="tag">Evolução</span><h3>Forma única</h3><p>O treino decide a forma. Dois iguais podem virar monstros diferentes.</p></div>
         </div></div>
       </div>
-      <ul class="perks">
-        <li>Sem anúncios</li>
-        <li>Sem compras</li>
-        <li>Funciona sem internet</li>
-        <li>Amigos por NFC</li>
-      </ul>
+      <div class="plate stats"><div class="in">
+        <div>
+          <p class="kicker">Atributos</p>
+          <h3>Cinco treinos, cinco <span class="grad">estilos de luta</span></h3>
+          <p>Cada treino é um minijogo. O que você treina muda como ele luta e em que arena ele brilha.</p>
+        </div>
+        <div class="rows">
+          <div class="bar-row"><span>Força</span><div class="meter" style="--v:78%;--c:#ff6b5a"><i></i></div><b>78</b></div>
+          <div class="bar-row"><span>Fôlego</span><div class="meter" style="--v:62%;--c:var(--hp)"><i></i></div><b>62</b></div>
+          <div class="bar-row"><span>Guarda</span><div class="meter" style="--v:55%;--c:#c08b5c"><i></i></div><b>55</b></div>
+          <div class="bar-row"><span>Agilidade</span><div class="meter" style="--v:70%;--c:var(--cyan)"><i></i></div><b>70</b></div>
+          <div class="bar-row"><span>Espírito</span><div class="meter" style="--v:90%;--c:var(--violet)"><i></i></div><b>90</b></div>
+        </div>
+      </div></div>
     </div>
   </section>
 
-  <section id="arenas" class="arenas slant-top">
+  <section id="arenas">
     <div class="wrap">
       <div class="head">
-        <div><p class="eyebrow">Nova arena</p><h2 class="title">Caverna de Cristal</h2></div>
-        <p>Você não dá ordem de golpe: anima seus parceiros e grita "Olha ali!" quando o cenário pode ajudar. O que cada um treinou decide quem aproveita.</p>
+        <div><p class="kicker">Nova arena</p><h2>Caverna de <span class="grad">Cristal</span></h2></div>
+        <p>Você não dá ordem de golpe: anima seus parceiros e grita "Olha ali!" quando o cenário pode ajudar.</p>
       </div>
-      <div class="cave-feature">
-        <div class="scene cave-scene" aria-hidden="true"></div>
-        <ul class="legend">
-          <li>
-            <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M14 4 L40 4 L30 30 L27 50 L24 30 Z" fill="#a8e4f7" stroke="#17111f" stroke-width="3" stroke-linejoin="round"/><path d="M27 4 L40 4 L30 30 L27 50 Z" fill="#6fb4d8"/></svg>
-            <div><b>Estalactite</b><span>Quem tem <em>Espírito</em> percebe a hora de derrubar no rival. <em>Agilidade</em> ajuda a escapar.</span></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 40 L10 18 L26 8 L44 14 L50 34 L40 48 L14 50 Z" fill="#a79b8c" stroke="#17111f" stroke-width="3" stroke-linejoin="round"/><path d="M26 8 L44 14 L50 34 L40 48 L30 30 Z" fill="#7e7266"/></svg>
-            <div><b>Pedra</b><span>Dá cobertura contra ataque de longe. Quem tem <em>Força</em> arremessa.</span></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 54 54" aria-hidden="true"><rect x="22" y="26" width="10" height="22" fill="#efe6d0" stroke="#17111f" stroke-width="3"/><path d="M6 30 A21 19 0 0 1 48 30 Z" fill="#3fe0b8" stroke="#17111f" stroke-width="3"/><circle cx="18" cy="21" r="3" fill="#fff"/><circle cx="32" cy="17" r="3" fill="#fff"/></svg>
-            <div><b>Cogumelo</b><span>Quem pisa recupera energia para o supremo.</span></div>
-          </li>
-        </ul>
+      <div class="arena">
+        <div class="plate shot hud"><div class="in"><img src="img/cena-caverna.webp" alt="Luta na Caverna de Cristal com estalactites, pedra e cogumelos" loading="lazy"></div></div>
+        <div>
+          <span class="chip">Treino na Caverna · disponível</span>
+          <ul class="legend">
+            <li>
+              <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M14 4 L40 4 L30 30 L27 50 L24 30 Z" fill="rgba(56,217,255,.25)" stroke="#38d9ff" stroke-width="2" stroke-linejoin="round"/></svg>
+              <div><b>Estalactite</b><span>Quem tem <em>Espírito</em> percebe a hora de derrubar no rival. <em>Agilidade</em> ajuda a escapar.</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 40 L10 18 L26 8 L44 14 L50 34 L40 48 L14 50 Z" fill="rgba(138,107,255,.25)" stroke="#8a6bff" stroke-width="2" stroke-linejoin="round"/></svg>
+              <div><b>Pedra</b><span>Cobertura contra ataque de longe. Quem tem <em>Força</em> arremessa.</span></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 54 54" aria-hidden="true"><rect x="22" y="26" width="10" height="22" fill="none" stroke="#4dffa0" stroke-width="2"/><path d="M6 30 A21 19 0 0 1 48 30 Z" fill="rgba(77,255,160,.25)" stroke="#4dffa0" stroke-width="2"/></svg>
+              <div><b>Cogumelo</b><span>Quem pisa recupera energia para o supremo.</span></div>
+            </li>
+          </ul>
+        </div>
       </div>
-      <h3 class="soon-title">Próximas arenas</h3>
       <div class="soon">
-        <div class="facet"><div class="face" style="--bg-soon: linear-gradient(160deg, #2f8a4a, #12401f)">
-          <span class="lock">Em breve</span><img src="img/mon-verdestrama.webp" alt="" loading="lazy">
+        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(77,255,160,.35), transparent 60%), linear-gradient(160deg, #0c2a2a, #050d27); --rim: rgba(77,255,160,.7)">
+          <span class="chip lock">Bloqueada</span><img src="img/3d/034-fendapolen-4-adulto.webp" alt="" loading="lazy">
           <b>Floresta Viva</b><span>Cipós e moitas para quem treinou Agilidade.</span>
         </div></div>
-        <div class="facet"><div class="face" style="--bg-soon: linear-gradient(160deg, #e0592b, #4a1410)">
-          <span class="lock">Em breve</span><img src="img/mon-cidraco.webp" alt="" loading="lazy">
+        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(255,107,90,.4), transparent 60%), linear-gradient(160deg, #2a0f14, #050d27); --rim: rgba(255,107,90,.8)">
+          <span class="chip lock">Bloqueada</span><img src="img/3d/028-copafuso-4-adulto.webp" alt="" loading="lazy">
           <b>Cratera</b><span>Lava e gêiseres que só o Fôlego atravessa.</span>
         </div></div>
-        <div class="facet"><div class="face" style="--bg-soon: linear-gradient(160deg, #a07548, #3b2614)">
-          <span class="lock">Em breve</span><img src="img/mon-geordraco.webp" alt="" loading="lazy">
+        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(192,139,92,.4), transparent 60%), linear-gradient(160deg, #241a10, #050d27); --rim: rgba(255,207,77,.7)">
+          <span class="chip lock">Bloqueada</span><img src="img/3d/010-bojaforte-2-crianca.webp" alt="" loading="lazy">
           <b>Pedreira</b><span>Rochas para arremessar e muros para segurar.</span>
         </div></div>
       </div>
     </div>
   </section>
 
-  <section id="monstros" class="monsters">
+  <section id="monstros">
     <div class="wrap">
       <div class="head">
-        <div><p class="eyebrow">Dex</p><h2 class="title">Monstros</h2></div>
-        <p>Nove elementos, cada um com uma habilidade e um golpe supremo. Alguns dos adultos que você pode criar:</p>
+        <div><p class="kicker">Dex</p><h2>Monstros e <span class="grad">elementos</span></h2></div>
+        <p>Nove elementos, cada um com habilidade e golpe supremo. Alguns dos adultos que você pode criar:</p>
       </div>
       <div class="filters" role="group" aria-label="Filtrar por elemento">
         <button type="button" aria-pressed="true" data-el="todos">Todos</button>
@@ -308,99 +202,95 @@
         <button type="button" aria-pressed="false" data-el="luz" style="--c:var(--el-luz)"><i></i>Luz</button>
       </div>
       <div class="dex" id="dex"></div>
-      <p class="count">São mais de <strong>900</strong> formas para descobrir.</p>
+      <p class="count">Mais de <strong>900</strong> formas para descobrir na Dex</p>
+
+      <div class="lineup">
+        <p class="kicker">Nova geração</p>
+        <h3>Criaturas em <span class="grad">3D</span>, dos filmes da franquia</h3>
+        <div class="stage" tabindex="0" aria-label="Galeria de criaturas em 3D">
+          <figure class="mon"><div class="pic"><img src="img/3d/000-quilavela-4-adulto.webp" alt="Quilavela adulto" loading="lazy"></div><div><b>Quilavela</b><small>Marés · adulto</small></div></figure>
+          <figure class="mon"><div class="pic"><img src="img/3d/017-franjalva-3-jovem.webp" alt="Franjalva jovem" loading="lazy"></div><div><b>Franjalva</b><small>Frio e altitude · jovem</small></div></figure>
+          <figure class="mon"><div class="pic"><img src="img/3d/019-veuprumo-2-crianca.webp" alt="Veuprumo criança" loading="lazy"></div><div><b>Veuprumo</b><small>Frio e altitude · criança</small></div></figure>
+          <figure class="mon"><div class="pic"><img src="img/3d/029-seivastro-3-jovem.webp" alt="Seivastro jovem" loading="lazy"></div><div><b>Seivastro</b><small>Bosque · jovem</small></div></figure>
+          <figure class="mon"><div class="pic"><img src="img/3d/024-velamanto-1-bebe.webp" alt="Velamanto bebê" loading="lazy"></div><div><b>Velamanto</b><small>Frio e altitude · bebê</small></div></figure>
+          <figure class="mon"><div class="pic"><img src="img/3d/028-copafuso-4-adulto.webp" alt="Copafuso adulto" loading="lazy"></div><div><b>Copafuso</b><small>Bosque · adulto</small></div></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="novidades">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Notas da atualização</p><h2>Versão <span class="grad">0.5</span></h2></div>
+        <p>O que chegou na última atualização do jogo, de 30 de novembro de 2026.</p>
+      </div>
+      <div class="patch">
+        <a class="plate lead-card" href="#arenas" style="text-decoration:none"><div class="in">
+          <img src="img/cena-caverna.webp" alt="Luta na Caverna de Cristal" loading="lazy">
+          <div class="body"><span class="chip">Arena</span><h3>Caverna de Cristal</h3><p>A primeira arena em que o cenário entra na luta. Estalactites, pedras, cogumelos e o comando "Olha ali!".</p><p class="version">v0.5 · 30.11.2026</p></div>
+        </div></a>
+        <div class="notes">
+          <div class="plate note"><div class="in"><span class="chip">Visual</span><div><h3>Mundo isométrico</h3><p>Fazenda, quarto e arenas ganharam profundidade.</p></div></div></div>
+          <div class="plate note"><div class="in"><span class="chip">Treino</span><div><h3>Treinos reequilibrados</h3><p>Cada atributo brilha num tipo de arena.</p></div></div></div>
+          <div class="plate note"><div class="in"><span class="chip">Fazenda</span><div><h3>Visitas com presente</h3><p>Receba visitas e guarde as fotos no diário.</p></div></div></div>
+          <div class="plate note"><div class="in"><span class="chip">Batalha</span><div><h3>Arena em tela cheia</h3><p>Câmera que segue o parceiro que você tocar.</p></div></div></div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="testar" class="join">
     <div class="wrap">
-      <div>
-        <p class="eyebrow">Teste fechado</p>
-        <h2 class="title">Jogue antes de todo mundo</h2>
-        <p>Estamos montando o grupo de teste da Google Play. Quem entra joga antes do lançamento e ajuda a deixar o jogo melhor.</p>
-        <ol class="steps">
-          <li>Mande um e-mail com a conta Google do seu celular Android.</li>
-          <li>Você recebe o convite da Google Play.</li>
-          <li>Instale, jogue e conte o que achou.</li>
-        </ol>
-        <div class="btns">
-          <a class="btn red" href="mailto:tallys.roberto@hotmail.com?subject=Quero%20testar%20o%20Soulmonsters%20Bolso">Quero testar</a>
-          <a class="btn ghost" href="mailto:tallys.roberto@hotmail.com?subject=Avise-me%20no%20lan%C3%A7amento%20do%20Soulmonsters%20Bolso">Avise-me no lançamento</a>
+      <div class="plate box"><div class="in">
+        <div style="position:relative;z-index:1">
+          <p class="kicker">Missão: teste fechado</p>
+          <h2>Jogue antes de <span class="grad">todo mundo</span></h2>
+          <ul class="quest">
+            <li><i aria-hidden="true"></i><span><b>Mande um e-mail</b> com a conta Google do seu celular Android.</span></li>
+            <li><i aria-hidden="true"></i><span><b>Receba o convite</b> da Google Play.</span></li>
+            <li><i aria-hidden="true"></i><span><b>Instale, jogue</b> e conte o que achou.</span></li>
+          </ul>
+          <div class="btns">
+            <a class="btn" href="mailto:tallys.roberto@hotmail.com?subject=Quero%20testar%20o%20SoulMonsters%20Bolso">Quero testar</a>
+            <a class="btn ghost" href="mailto:tallys.roberto@hotmail.com?subject=Avise-me%20no%20lan%C3%A7amento%20do%20SoulMonsters%20Bolso">Avise-me no lançamento</a>
+          </div>
+          <p style="margin-top:18px;color:var(--muted)">Ou escreva para <span class="mail">tallys.roberto@hotmail.com</span></p>
         </div>
-        <p>Ou escreva direto para <span class="mail">tallys.roberto@hotmail.com</span></p>
-      </div>
-      <div class="pals" aria-hidden="true">
-        <img class="bob" src="img/mon-solguarda.webp" alt="" style="left:16%;top:0;width:70%">
-        <img class="bob d1" src="img/mon-azulim.webp" alt="" style="left:0;top:58%;width:38%">
-        <img class="bob d2" src="img/mon-anaconda-baby.webp" alt="" style="left:66%;top:62%;width:32%">
-      </div>
+        <div class="pals" aria-hidden="true">
+          <img src="img/3d/019-veuprumo-1-bebe.webp" alt="" style="left:0;top:8%;width:62%">
+          <img src="img/3d/024-velamanto-1-bebe.webp" alt="" style="right:0;bottom:4%;width:56%">
+        </div>
+      </div></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="bunting" aria-hidden="true"></div>
-  <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Soulmonsters Bolso, início">
-      <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
-      <span class="logo-tag">Bolso</span>
-    </a>
-    <nav aria-label="Rodapé">
-      <a href="index.html#novidades">Novidades</a>
-      <a href="index.html#testar">Quero testar</a>
-      <a href="suporte.html">Suporte</a>
-      <a href="privacidade.html">Privacidade</a>
-    </nav>
-    <p>Soulmonsters Bolso e seus personagens © 2026 Tallys Roberto de Carvalho Pinto. Jogo para Android.</p>
+  <div class="circuit" aria-hidden="true"></div>
+  <div class="wrap foot">
+    <div class="brand-col">
+      <img src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
+      <p>SoulMonsters Bolso: o bichinho virtual de batalha onde seu monstro mora no seu celular.</p>
+    </div>
+    <div>
+      <h4>Jogo</h4>
+      <ul><li><a href="index.html#trailer">Trailer</a></li><li><a href="index.html#jogo">Como se joga</a></li><li><a href="index.html#arenas">Arenas</a></li><li><a href="index.html#monstros">Monstros</a></li></ul>
+    </div>
+    <div>
+      <h4>Jogadores</h4>
+      <ul><li><a href="index.html#testar">Teste fechado</a></li><li><a href="index.html#novidades">Novidades</a></li><li><a href="suporte.html">Suporte</a></li><li><a href="privacidade.html">Privacidade</a></li></ul>
+    </div>
+    <div>
+      <h4>Marca</h4>
+      <ul><li><a href="institucional/">SoulMonsters</a></li><li><a href="institucional/#imprensa">Imprensa</a></li><li><a href="mailto:tallys.roberto@hotmail.com">Contato</a></li></ul>
+    </div>
+  </div>
+  <img class="foot-peek" src="img/3d/029-seivastro-2-crianca.webp" alt="" aria-hidden="true">
+  <div class="legal">
+    <div class="wrap"><span>© 2026 SoulMonsters · Tallys Roberto de Carvalho Pinto</span><span>Android · v0.5</span></div>
   </div>
 </footer>
-
-<template id="cave-art">
-  <svg viewBox="0 0 600 500">
-    <defs>
-      <pattern id="slabs" width="50" height="25" patternUnits="userSpaceOnUse"><path d="M0 12.5 L25 0 L50 12.5 L25 25 Z" fill="#615889" stroke="#4d4577" stroke-width="1.2"/></pattern>
-      <clipPath id="floor"><path d="M300 150 L560 280 L300 410 L40 280 Z"/></clipPath>
-    </defs>
-    <g stroke="#17111f" stroke-width="3" stroke-linejoin="round">
-      <path d="M40 280 L40 170 L70 120 L100 150 L130 90 L170 130 L210 70 L250 110 L300 50 L300 150 Z" fill="#4a4070"/>
-      <path d="M300 150 L300 50 L340 100 L380 60 L420 120 L460 80 L500 140 L530 110 L560 170 L560 280 Z" fill="#3a3260"/>
-      <path d="M40 280 L300 410 L300 450 L40 320 Z" fill="#3a3260"/>
-      <path d="M300 410 L560 280 L560 320 L300 450 Z" fill="#2a2450"/>
-      <path d="M300 150 L560 280 L300 410 L40 280 Z" fill="#5a5280"/>
-    </g>
-    <rect x="30" y="140" width="540" height="280" fill="url(#slabs)" clip-path="url(#floor)"/>
-    <path d="M300 150 L560 280 L300 410 L40 280 Z" fill="none" stroke="#17111f" stroke-width="3.5" stroke-linejoin="round"/>
-    <g stroke="#17111f" stroke-width="2.5" stroke-linejoin="round">
-      <path d="M90 205 L100 175 L110 205 L104 225 L96 225 Z" fill="#63e6ff"/>
-      <path d="M150 170 L158 145 L166 170 L161 186 L155 186 Z" fill="#d18cff"/>
-      <path d="M440 165 L450 135 L460 165 L454 185 L446 185 Z" fill="#63e6ff"/>
-      <path d="M505 205 L512 182 L519 205 L515 220 L509 220 Z" fill="#d18cff"/>
-    </g>
-    <g stroke="#17111f" stroke-width="3" stroke-linejoin="round">
-      <path d="M150 0 L182 0 L170 70 L166 104 L162 70 Z" fill="#a8e4f7"/>
-      <path d="M440 0 L468 0 L458 56 L454 84 L450 56 Z" fill="#a8e4f7"/>
-    </g>
-    <ellipse class="warn" cx="318" cy="292" rx="60" ry="30" fill="#ff4d3d" stroke="#ff4d3d" stroke-width="3"/>
-    <path d="M296 0 L340 0 L326 30 L318 36 L310 30 Z" fill="#4a4070" stroke="#17111f" stroke-width="3" stroke-linejoin="round"/>
-    <g class="drop" stroke="#17111f" stroke-width="3" stroke-linejoin="round">
-      <path d="M302 30 L334 30 L324 90 L318 128 L312 90 Z" fill="#a8e4f7"/>
-      <path d="M318 30 L334 30 L324 90 L318 128 Z" fill="#6fb4d8"/>
-    </g>
-    <g stroke="#17111f" stroke-width="3" stroke-linejoin="round">
-      <path d="M110 330 L116 296 L140 282 L168 290 L178 320 L162 340 L124 344 Z" fill="#a79b8c"/>
-      <path d="M140 282 L168 290 L178 320 L162 340 L150 312 Z" fill="#7e7266"/>
-    </g>
-    <g stroke="#17111f" stroke-width="2.5">
-      <ellipse cx="465" cy="352" rx="38" ry="14" fill="#3fe0b8" opacity=".3" stroke="none"/>
-      <rect x="452" y="330" width="8" height="20" fill="#efe6d0"/><path d="M438 334 A18 15 0 0 1 474 334 Z" fill="#3fe0b8"/>
-      <rect x="472" y="338" width="7" height="14" fill="#efe6d0"/><path d="M462 341 A13 11 0 0 1 489 341 Z" fill="#3fe0b8"/>
-    </g>
-  </svg>
-  <span class="shadow" style="left:15%;top:70%;width:22%"></span>
-  <span class="shadow" style="left:60%;top:68%;width:22%"></span>
-  <img class="mon bob d1" src="img/mon-glacerol.webp" alt="" style="left:10%;top:36%;width:32%">
-  <img class="mon bob d2" src="img/mon-cidraco.webp" alt="" style="left:56%;top:30%;width:32%">
-</template>
 
 <script src="main.js"></script>
 </body>
