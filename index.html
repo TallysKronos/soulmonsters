@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SoulMonsters Bolso</title>
-<meta name="description" content="Bichinho virtual de batalha para Android: cuide, treine e evolua Soulmonsters que vivem no seu celular. Arenas que lutam junto e lutas com amigos por NFC.">
+<meta name="description" content="Simulador de batalhas de monstros para Android em pixel art 2D. Crie, treine e evolua seus Soulmonsters. Explore também os shorts em 3D e live-action da franquia.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SoulMonsters Bolso">
 <meta property="og:description" content="Seu monstro mora no seu celular. Cuide, treine, evolua e lute.">
@@ -13,285 +13,99 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#030817">
+<meta name="theme-color" content="#070f24">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="shonen.css">
+<link rel="stylesheet" href="universe.css">
+<link rel="stylesheet" href="episodio.css">
 </head>
 <body>
-
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-  <div class="plate"><div class="in">
-    <div class="row">
-      <a class="logo" href="index.html" aria-label="SoulMonsters Bolso, início">
-        <img class="brand" src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
-        <span class="logo-tag">BOLSO</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-      <nav class="nav" id="menu" aria-label="Principal">
-        <a href="#trailer">Trailer</a>
-        <a href="#jogo">O jogo</a>
-        <a href="#arenas">Arenas</a>
-        <a href="#monstros">Monstros</a>
-        <a href="#novidades">Novidades</a>
-        <a href="suporte.html">Suporte</a>
-        <a class="btn nav-cta" href="#testar">Quero testar</a>
-      </nav>
-    </div>
-  </div></div>
-  <div class="scrim" aria-hidden="true"></div>
+  <div class="navigation wrap">
+    <a class="logo" href="index.html" aria-label="Soulmonsters Bolso, início"><img src="img/soulmonsters-marca.svg" width="2172" height="724" alt="Soulmonsters"><span>Bolso</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav" id="menu" aria-label="Principal"><a href="#jogo">O jogo</a><a href="#monstros">SoulDex</a><a href="#serie">Série</a><a href="#trailer">Shorts</a><a href="institucional/">O universo</a><a class="nav-cta" href="#testar"><span class="invite-copy"><small>Teste fechado · Android</small><strong>Solicitar convite</strong></span><span class="invite-arrow" aria-hidden="true">↗</span></a></nav>
+  </div><div class="scrim" aria-hidden="true"></div>
 </header>
-
-<main>
-  <section class="open" aria-label="SoulMonsters Bolso">
-    <div class="bg" aria-hidden="true"></div>
-    <div class="wrap">
-      <div>
-        <p class="kicker">Bichinho virtual de batalha · Android</p>
-        <h1>Seu monstro mora <span class="grad">no seu celular</span></h1>
-        <p class="lead">Choque o ovo, cuide, treine e veja seu SoulMonster evoluir. Quando o vínculo fica forte, ele atravessa a tela para lutar.</p>
-        <div class="btns">
-          <a class="btn" href="#testar">Quero testar</a>
-          <a class="btn ghost play" href="#trailer"><i class="play" aria-hidden="true"></i>Ver trailer</a>
-        </div>
-        <div class="chips">
-          <span class="chip">Em breve na Google Play</span>
-          <span class="chip">Sem anúncios</span>
-          <span class="chip">Sem compras</span>
-          <span class="chip">Amigos por NFC</span>
-        </div>
+<main id="conteudo">
+  <section class="tech-hero" aria-labelledby="hero-title">
+    <img class="tech-city" src="img/epico-v1/cidade-portal.webp" alt="" width="1672" height="941" fetchpriority="high">
+    <div class="tech-vignette" aria-hidden="true"></div>
+    <div class="tech-speedlines" aria-hidden="true"></div>
+    <div class="wrap tech-layout">
+      <div class="tech-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Simulador de batalhas de monstros · Android</p>
+        <h1 id="hero-title">Treine. Evolua.<br><span>Domine<br>a arena.</span></h1>
+        <p class="intro">Crie seu parceiro, desenvolva seus atributos e descubra novas formas. Na arena, cada treino faz diferença.</p>
+        <div class="actions"><a class="button primary" href="#testar">Entrar no teste <span aria-hidden="true">↗</span></a><a class="watch" href="#jogo"><span aria-hidden="true">▶</span> Conheça o jogo 2D</a></div>
+        <p class="availability">Soulmonsters Bolso · Teste fechado · Jogue offline</p>
       </div>
-      <div class="summon">
-        <img class="mon3d" src="img/3d/019-veuprumo-4-adulto.webp" alt="Veuprumo adulto saindo da tela do celular">
-        <div class="status-card plate" aria-hidden="true"><div class="in">
-          <div class="name"><b>Veuprumo</b><span class="lv">NV 32</span></div>
-          <span class="chip el" style="--c:var(--el-gelo)">Gelo · adulto</span>
-          <div class="bar-row"><span>HP</span><div class="meter" style="--v:86%;--c:var(--hp)"><i></i></div></div>
-          <div class="bar-row"><span>EN</span><div class="meter" style="--v:64%;--c:var(--cyan)"><i></i></div></div>
-          <div class="bar-row"><span>XP</span><div class="meter" style="--v:41%;--c:var(--gold)"><i></i></div></div>
-        </div></div>
+      <img class="tech-cast" src="img/epico-v1/criaturas-keyart.webp" alt="Azultor, Auriflama e Velocista Relâmpago em uma composição de batalha" width="1400" height="1050" fetchpriority="high">
+      <span class="keyart-caption">Arte do universo Soulmonsters</span>
+    </div>
+    <img class="tech-thread" src="img/epico-v1/lacos-almaticos.webp" width="1600" height="533" alt="">
+    <div class="media-rail wrap"><a href="#jogo"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#spool"></use></svg><strong>O jogo</strong><span>Simulador · Pixel art 2D</span><i aria-hidden="true">↗</i></a><a href="#trailer"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#shorts"></use></svg><strong>Os shorts</strong><span>Animação 3D e live-action</span><i aria-hidden="true">↗</i></a><a href="institucional/"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#creature"></use></svg><strong>O universo</strong><span>Criaturas, histórias e evoluções</span><i aria-hidden="true">↗</i></a></div>
+  </section>
+
+  <section id="jogo" class="daily-life section-pad">
+    <div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">Soulmonsters Bolso · Gameplay em pixel art 2D</p><h2>Seu treino.<br><span>A força do seu time.</span></h2></div><p>Cuide dos seus parceiros, treine os atributos e explore os caminhos de evolução. O preparo acompanha você até a arena.</p></div>
+      <div class="life-grid">
+        <article class="life-feature"><div class="game-window"><img src="img/cena-toque.webp" width="640" height="800" alt="Captura do jogo com o Soulmonster pedindo toca aqui" loading="lazy"><span>Dentro do jogo</span></div><div><p class="eyebrow">Criação e vínculo</p><h3>Seu parceiro.<br>Seu potencial.</h3><p>Dê comida, faça carinho e preste atenção no que seu parceiro pede. Cada um tem suas preferências.</p></div></article>
+        <div class="life-details"><article><img src="img/cena-treino.webp" width="640" height="800" alt="Treino de um Soulmonster no jogo" loading="lazy"><div><h3>Descubra a força dele.</h3><p>Minijogos de treino desenvolvem cinco atributos e diferentes estilos de luta.</p></div></article><article><img src="img/cena-horta.webp" width="640" height="800" alt="Horta da fazenda do jogador" loading="lazy"><div><h3>Façam um lugar de vocês.</h3><p>Cuide da horta, monte sua fazenda e receba visitas com presentes.</p></div></article></div>
       </div>
     </div>
   </section>
 
-  <section id="trailer">
+  <section id="evolucao" class="evolution-lab section-pad"><div class="wrap lab-layout"><div class="lab-copy"><p class="eyebrow"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#evolution"></use></svg>Caminhos de evolução</p><h2>O próximo nível<br><span>ganha outra forma.</span></h2><p>Explore o bebê Azulim e a forma adulta Azultor, da família Azulão. Conheça os estágios e caminhos dessa linhagem na SoulDex.</p><div class="lab-traits"><span>Asas de pipa</span><span>Estrutura viva</span><span>Identidade da família</span></div></div>      <div class="bond-stage" style="--growth:0">
+        <span class="wind-circle wind-one" aria-hidden="true"></span><span class="wind-circle wind-two" aria-hidden="true"></span>
+        <img class="bond-adult" src="img/vinculo-v2/azultor.webp" alt="" width="1300" height="867" fetchpriority="high">
+        <img class="bond-child" src="img/vinculo-v2/azulim.webp" alt="" width="800" height="800" fetchpriority="high">
+        <div class="bond-caption" aria-live="polite" aria-atomic="true"><span id="form-stage">Forma bebê</span><strong id="form-name">Azulim</strong></div>
+        <div class="growth-control"><label for="growth">Explore a transformação <span aria-hidden="true">↔</span></label><input id="growth" type="range" min="0" max="100" value="0" aria-valuetext="Azulim, forma bebê"><div class="growth-ends"><span>Azulim</span><span>Azultor</span></div></div>
+      </div></div></section>
+
+  <section id="serie" class="episode section-pad" aria-labelledby="serie-title">
     <div class="wrap">
-      <div class="head">
-        <div><p class="kicker">Trailer de estreia</p><h2>Um vínculo, um rival, <span class="grad">uma evolução</span></h2></div>
-        <p>Trinta segundos da história que todo jogador vive: começar pequeno, enfrentar um rival e evoluir.</p>
-      </div>
-      <div class="screen hud">
-        <div class="plate"><div class="in">
-          <video id="trailer-video" src="video/trailer.mp4" poster="video/capa-trailer-tech.jpg" preload="none" playsinline controls></video>
-        </div></div>
-        <button class="big-play" type="button" aria-label="Assistir ao trailer"><i aria-hidden="true"></i><span>Assistir</span></button>
-      </div>
-      <div class="scenes">
-        <figure><img src="img/quadro-herois.webp" alt="Ela e o parceiro filhote lado a lado" loading="lazy"><figcaption>O começo</figcaption></figure>
-        <figure><img src="img/quadro-vs.webp" alt="Os dois filhotes frente a frente" loading="lazy"><figcaption>O rival</figcaption></figure>
-        <figure><img src="img/quadro-rival.webp" alt="A forma gigante do rival" loading="lazy"><figcaption>A ameaça</figcaption></figure>
-        <figure><img src="img/quadro-agora.webp" alt="Ela grita Agora" loading="lazy"><figcaption>O vínculo</figcaption></figure>
-        <figure><img src="img/quadro-evolucao.webp" alt="O parceiro evoluindo entre raios" loading="lazy"><figcaption>A evolução</figcaption></figure>
-        <figure><img src="img/quadro-juntos.webp" alt="Os dois juntos ao pôr do sol" loading="lazy"><figcaption>Juntos</figcaption></figure>
+      <div class="ep-head"><div><p class="eyebrow">Série Soulmonsters · Episódio 2</p><h2 id="serie-title">Primeira <span>manhã.</span></h2></div><p>Teo acorda com Solim no ombro. Os dois dividem a comida, o primeiro voo e o primeiro tombo. Lá fora, o vento chama para a primeira evolução.</p></div>
+      <div class="ep-stage">
+        <img class="layer ep-fundo" src="img/serie-ep2/fundo.webp" alt="" width="1920" height="1080" loading="lazy">
+        <img class="layer ep-dupla" src="img/serie-ep2/dupla.webp" alt="Teo e Raio de Sol de testas encostadas" width="1522" height="872" loading="lazy">
+        <img class="layer ep-solim" src="img/serie-ep2/solim.webp" alt="Solim voando com o capuz aberto" width="807" height="576" loading="lazy">
+        <button class="ep-play" type="button"><span aria-hidden="true">▶</span><span>Assistir ao episódio</span><small>1:15</small></button>
+        <video hidden controls playsinline preload="none" tabindex="-1" aria-label="Episódio 2: Primeira manhã"><source src="video/serie/ep2-primeira-manha-720.mp4" type="video/mp4" media="(max-width: 800px)"><source src="video/serie/ep2-primeira-manha.mp4" type="video/mp4"></video>
       </div>
     </div>
   </section>
 
-  <section id="jogo">
-    <div class="wrap">
-      <div class="head">
-        <div><p class="kicker">Como se joga</p><h2>Cuide. Treine. <span class="grad">Evolua.</span></h2></div>
-        <p>Um dia no SoulMonsters Bolso. Tudo se ganha jogando, e o jogo funciona sem internet.</p>
-      </div>
-      <div class="loop">
-        <div class="plate step"><div class="in">
-          <img src="img/cena-quarto.webp" alt="Soulmonster no quarto recebendo comida" loading="lazy">
-          <div class="body"><span class="tag">Cuidar</span><h3>Comida e carinho</h3><p>Com o dedo. Cada um tem a comida preferida e o lugar onde ama cafuné.</p></div>
-        </div></div>
-        <div class="plate step"><div class="in">
-          <img src="img/cena-toque.webp" alt="Soulmonster pedindo toca aqui" loading="lazy">
-          <div class="body"><span class="tag">Vínculo</span><h3>Toca aqui</h3><p>Ele pede atenção, avisa quando precisa e responde a quem cuida.</p></div>
-        </div></div>
-        <div class="plate step"><div class="in">
-          <img src="img/cena-horta.webp" alt="Horta isométrica" loading="lazy">
-          <div class="body"><span class="tag">Fazenda</span><h3>Monte seu mundo</h3><p>Fazendas com biomas, aparelhos de treino, horta e visitas.</p></div>
-        </div></div>
-        <div class="plate step"><div class="in">
-          <div class="art3d"><img src="img/3d/029-seivastro-4-adulto.webp" alt="Seivastro adulto" loading="lazy"></div>
-          <div class="body"><span class="tag">Evolução</span><h3>Forma única</h3><p>O treino decide a forma. Dois iguais podem virar monstros diferentes.</p></div>
-        </div></div>
-      </div>
-      <div class="plate stats"><div class="in">
-        <div>
-          <p class="kicker">Atributos</p>
-          <h3>Cinco treinos, cinco <span class="grad">estilos de luta</span></h3>
-          <p>Cada treino é um minijogo. O que você treina muda como ele luta e em que arena ele brilha.</p>
-        </div>
-        <div class="rows">
-          <div class="bar-row"><span>Força</span><div class="meter" style="--v:78%;--c:#ff6b5a"><i></i></div><b>78</b></div>
-          <div class="bar-row"><span>Fôlego</span><div class="meter" style="--v:62%;--c:var(--hp)"><i></i></div><b>62</b></div>
-          <div class="bar-row"><span>Guarda</span><div class="meter" style="--v:55%;--c:#c08b5c"><i></i></div><b>55</b></div>
-          <div class="bar-row"><span>Agilidade</span><div class="meter" style="--v:70%;--c:var(--cyan)"><i></i></div><b>70</b></div>
-          <div class="bar-row"><span>Espírito</span><div class="meter" style="--v:90%;--c:var(--violet)"><i></i></div><b>90</b></div>
-        </div>
-      </div></div>
+  <section id="trailer" class="film section-pad">
+    <div class="wrap film-layout"><div class="film-copy"><p class="eyebrow">Shorts · Cinematics e histórias do universo</p><h2>A batalha cresce.<br><span>O universo também.</span></h2><p>Encontros, rivalidades e transformações em histórias do universo Soulmonsters. Assista a um dos filmes da franquia.</p><span class="film-duration">35 segundos · Short do universo</span></div><div class="screen"><video id="trailer-video" src="video/trailer.mp4" poster="video/capa-trailer-tech.jpg" preload="none" controls playsinline aria-label="Short do universo Soulmonsters"></video><button class="big-play" type="button" aria-label="Assistir ao short em destaque"><span aria-hidden="true">▶</span><span>Assistir ao short</span></button></div></div>
+    <div class="wrap shorts-shelf"><div class="shorts-shelf-head"><h3>Explore os shorts</h3><span>Histórias do universo Soulmonsters</span></div><div class="shorts-grid">
+      <button class="short-card selected" data-short="universo" type="button" aria-pressed="true"><div class="short-thumb"><img src="video/capa-trailer-tech.jpg" width="864" height="486" alt="" loading="lazy"><span class="short-play" aria-hidden="true">▶</span><span class="short-time">0:35</span></div><span class="short-kind">Short do universo</span><strong>Soulmonsters em movimento</strong><span class="short-action">Em destaque ↑</span></button>
+      <button class="short-card" data-short="mormaco" type="button" aria-pressed="false"><div class="short-thumb"><img src="video/shorts/mormaco.webp" width="864" height="486" alt="Mormaço parcialmente submerso no lago" loading="lazy"><span class="short-play" aria-hidden="true">▶</span><span class="short-time">0:12</span></div><span class="short-kind">Cinematic · Animação 2D</span><strong>Mormaço · O despertar no lago</strong><span class="short-action">Assistir ao short ↗</span></button>
+      <button class="short-card" data-short="retalho" type="button" aria-pressed="false"><div class="short-thumb"><img src="video/shorts/retalho.webp" width="864" height="486" alt="Retalho mascarado em postura de ameaça" loading="lazy"><span class="short-play" aria-hidden="true">▶</span><span class="short-time">0:05</span></div><span class="short-kind">Cinematic · Animação 2D</span><strong>Retalho · Rosnado de ameaça</strong><span class="short-action">Assistir ao short ↗</span></button>
+    </div><p class="shorts-caption">As cinematics e os shorts apresentam histórias da franquia. Veja o visual do jogo na seção <a href="#jogo">gameplay em pixel art 2D</a>.</p></div>
+  </section>
+
+  <section id="arenas" class="arena-section section-pad">
+    <div class="wrap arena-layout"><div class="arena-art"><img src="img/cena-caverna.webp" width="640" height="800" alt="Gameplay de batalha na Caverna de Cristal" loading="lazy"><span>Gameplay · Caverna de Cristal</span></div><div class="arena-copy"><p class="eyebrow"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#arena"></use></svg>A primeira batalha de vocês</p><h2>Até a arena<br><span>entra na luta.</span></h2><p>Anime seus parceiros e dê o aviso na hora certa. Na Caverna de Cristal, o cenário também pode decidir a batalha.</p><ul class="arena-features"><li><span aria-hidden="true">◇</span><div><h3>Espírito para perceber.</h3><p>Uma estalactite pode cair no rival. Reconheça a oportunidade.</p></div></li><li><span aria-hidden="true">◈</span><div><h3>Força para transformar.</h3><p>Uma pedra vira cobertura ou um arremesso poderoso.</p></div></li></ul></div></div>
+  </section>
+
+  <aside id="novidades" class="release-note"><div class="wrap"><span>Novidades · v0.5</span><p>A Caverna de Cristal chegou com estalactites, pedras e cogumelos que participam da batalha.</p><a href="#arenas">Conheça a arena <span aria-hidden="true">↑</span></a></div></aside>
+  <section id="monstros" class="creatures section-pad">
+    <div class="wrap"><div class="section-heading"><div><p class="eyebrow"><svg class="soul-icon" aria-hidden="true"><use href="img/soul-icons.svg#creature"></use></svg>SoulDex · Famílias e evoluções</p><h2>Almas diferentes.<br><span>O mesmo laço.</span></h2></div><p>Descubra 132 formas de 17 famílias. Abra uma ficha para conhecer seus estágios e explorar os caminhos de evolução.</p></div>
+      <div class="dex-tools"><label class="dex-search"><span>Buscar na SoulDex</span><input id="dex-search" type="search" placeholder="Nome da criatura ou família" autocomplete="off" aria-controls="dex"></label><label><span>Estágio</span><select id="dex-stage" aria-controls="dex"><option value="adulto">Adulto</option><option value="todos">Todos os estágios</option><option value="bebe">Bebê</option><option value="crianca">Criança</option><option value="jovem">Jovem</option><option value="especial">Especial</option></select></label><label><span>Família</span><select id="dex-family" aria-controls="dex"><option value="todos">Todas as famílias</option></select></label><button id="dex-reset" type="button">Limpar filtros</button></div><div class="filters" role="group" aria-label="Filtrar criaturas por elemento"><button type="button" aria-pressed="true" data-el="todos">Todos</button><button type="button" aria-pressed="false" data-el="fogo">Fogo</button><button type="button" aria-pressed="false" data-el="agua">Água</button><button type="button" aria-pressed="false" data-el="vento">Vento</button><button type="button" aria-pressed="false" data-el="eletrico">Elétrico</button><button type="button" aria-pressed="false" data-el="terra">Terra</button><button type="button" aria-pressed="false" data-el="gelo">Gelo</button><button type="button" aria-pressed="false" data-el="natureza">Natureza</button><button type="button" aria-pressed="false" data-el="sombra">Sombra</button><button type="button" aria-pressed="false" data-el="luz">Luz</button></div>
+      <div class="dex" id="dex" data-filter="todos"></div><div class="dex-empty" id="dex-empty" hidden><h3>Nenhum Soulmonster por aqui.</h3><p>Tente outro nome ou limpe os filtros para explorar as famílias.</p></div><div class="dex-footer"><p id="dex-count" role="status">6 criaturas em destaque</p><button id="expand-dex" type="button" aria-expanded="false" aria-controls="dex">Ver toda a seleção <span aria-hidden="true">＋</span></button></div>
     </div>
   </section>
 
-  <section id="arenas">
-    <div class="wrap">
-      <div class="head">
-        <div><p class="kicker">Nova arena</p><h2>Caverna de <span class="grad">Cristal</span></h2></div>
-        <p>Você não dá ordem de golpe: anima seus parceiros e grita "Olha ali!" quando o cenário pode ajudar.</p>
-      </div>
-      <div class="arena">
-        <div class="plate shot hud"><div class="in"><img src="img/cena-caverna.webp" alt="Luta na Caverna de Cristal com estalactites, pedra e cogumelos" loading="lazy"></div></div>
-        <div>
-          <span class="chip">Treino na Caverna · disponível</span>
-          <ul class="legend">
-            <li>
-              <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M14 4 L40 4 L30 30 L27 50 L24 30 Z" fill="rgba(56,217,255,.25)" stroke="#38d9ff" stroke-width="2" stroke-linejoin="round"/></svg>
-              <div><b>Estalactite</b><span>Quem tem <em>Espírito</em> percebe a hora de derrubar no rival. <em>Agilidade</em> ajuda a escapar.</span></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M6 40 L10 18 L26 8 L44 14 L50 34 L40 48 L14 50 Z" fill="rgba(138,107,255,.25)" stroke="#8a6bff" stroke-width="2" stroke-linejoin="round"/></svg>
-              <div><b>Pedra</b><span>Cobertura contra ataque de longe. Quem tem <em>Força</em> arremessa.</span></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 54 54" aria-hidden="true"><rect x="22" y="26" width="10" height="22" fill="none" stroke="#4dffa0" stroke-width="2"/><path d="M6 30 A21 19 0 0 1 48 30 Z" fill="rgba(77,255,160,.25)" stroke="#4dffa0" stroke-width="2"/></svg>
-              <div><b>Cogumelo</b><span>Quem pisa recupera energia para o supremo.</span></div>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="soon">
-        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(77,255,160,.35), transparent 60%), linear-gradient(160deg, #0c2a2a, #050d27); --rim: rgba(77,255,160,.7)">
-          <span class="chip lock">Bloqueada</span><img src="img/3d/034-fendapolen-4-adulto.webp" alt="" loading="lazy">
-          <b>Floresta Viva</b><span>Cipós e moitas para quem treinou Agilidade.</span>
-        </div></div>
-        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(255,107,90,.4), transparent 60%), linear-gradient(160deg, #2a0f14, #050d27); --rim: rgba(255,107,90,.8)">
-          <span class="chip lock">Bloqueada</span><img src="img/3d/028-copafuso-4-adulto.webp" alt="" loading="lazy">
-          <b>Cratera</b><span>Lava e gêiseres que só o Fôlego atravessa.</span>
-        </div></div>
-        <div class="plate"><div class="in" style="--bg-soon: radial-gradient(ellipse at 80% 80%, rgba(192,139,92,.4), transparent 60%), linear-gradient(160deg, #241a10, #050d27); --rim: rgba(255,207,77,.7)">
-          <span class="chip lock">Bloqueada</span><img src="img/3d/010-bojaforte-2-crianca.webp" alt="" loading="lazy">
-          <b>Pedreira</b><span>Rochas para arremessar e muros para segurar.</span>
-        </div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="monstros">
-    <div class="wrap">
-      <div class="head">
-        <div><p class="kicker">Dex</p><h2>Monstros e <span class="grad">elementos</span></h2></div>
-        <p>Nove elementos, cada um com habilidade e golpe supremo. Alguns dos adultos que você pode criar:</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filtrar por elemento">
-        <button type="button" aria-pressed="true" data-el="todos">Todos</button>
-        <button type="button" aria-pressed="false" data-el="fogo" style="--c:var(--el-fogo)"><i></i>Fogo</button>
-        <button type="button" aria-pressed="false" data-el="agua" style="--c:var(--el-agua)"><i></i>Água</button>
-        <button type="button" aria-pressed="false" data-el="vento" style="--c:var(--el-vento)"><i></i>Vento</button>
-        <button type="button" aria-pressed="false" data-el="eletrico" style="--c:var(--el-eletrico)"><i></i>Elétrico</button>
-        <button type="button" aria-pressed="false" data-el="terra" style="--c:var(--el-terra)"><i></i>Terra</button>
-        <button type="button" aria-pressed="false" data-el="gelo" style="--c:var(--el-gelo)"><i></i>Gelo</button>
-        <button type="button" aria-pressed="false" data-el="natureza" style="--c:var(--el-natureza)"><i></i>Natureza</button>
-        <button type="button" aria-pressed="false" data-el="sombra" style="--c:var(--el-sombra)"><i></i>Sombra</button>
-        <button type="button" aria-pressed="false" data-el="luz" style="--c:var(--el-luz)"><i></i>Luz</button>
-      </div>
-      <div class="dex" id="dex"></div>
-      <p class="count">Mais de <strong>900</strong> formas para descobrir na Dex</p>
-
-      <div class="lineup">
-        <p class="kicker">Nova geração</p>
-        <h3>Criaturas em <span class="grad">3D</span>, dos filmes da franquia</h3>
-        <div class="stage" tabindex="0" aria-label="Galeria de criaturas em 3D">
-          <figure class="mon"><div class="pic"><img src="img/3d/000-quilavela-4-adulto.webp" alt="Quilavela adulto" loading="lazy"></div><div><b>Quilavela</b><small>Marés · adulto</small></div></figure>
-          <figure class="mon"><div class="pic"><img src="img/3d/017-franjalva-3-jovem.webp" alt="Franjalva jovem" loading="lazy"></div><div><b>Franjalva</b><small>Frio e altitude · jovem</small></div></figure>
-          <figure class="mon"><div class="pic"><img src="img/3d/019-veuprumo-2-crianca.webp" alt="Veuprumo criança" loading="lazy"></div><div><b>Veuprumo</b><small>Frio e altitude · criança</small></div></figure>
-          <figure class="mon"><div class="pic"><img src="img/3d/029-seivastro-3-jovem.webp" alt="Seivastro jovem" loading="lazy"></div><div><b>Seivastro</b><small>Bosque · jovem</small></div></figure>
-          <figure class="mon"><div class="pic"><img src="img/3d/024-velamanto-1-bebe.webp" alt="Velamanto bebê" loading="lazy"></div><div><b>Velamanto</b><small>Frio e altitude · bebê</small></div></figure>
-          <figure class="mon"><div class="pic"><img src="img/3d/028-copafuso-4-adulto.webp" alt="Copafuso adulto" loading="lazy"></div><div><b>Copafuso</b><small>Bosque · adulto</small></div></figure>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="novidades">
-    <div class="wrap">
-      <div class="head">
-        <div><p class="kicker">Notas da atualização</p><h2>Versão <span class="grad">0.5</span></h2></div>
-        <p>O que chegou na última atualização do jogo, de 30 de novembro de 2026.</p>
-      </div>
-      <div class="patch">
-        <a class="plate lead-card" href="#arenas" style="text-decoration:none"><div class="in">
-          <img src="img/cena-caverna.webp" alt="Luta na Caverna de Cristal" loading="lazy">
-          <div class="body"><span class="chip">Arena</span><h3>Caverna de Cristal</h3><p>A primeira arena em que o cenário entra na luta. Estalactites, pedras, cogumelos e o comando "Olha ali!".</p><p class="version">v0.5 · 30.11.2026</p></div>
-        </div></a>
-        <div class="notes">
-          <div class="plate note"><div class="in"><span class="chip">Visual</span><div><h3>Mundo isométrico</h3><p>Fazenda, quarto e arenas ganharam profundidade.</p></div></div></div>
-          <div class="plate note"><div class="in"><span class="chip">Treino</span><div><h3>Treinos reequilibrados</h3><p>Cada atributo brilha num tipo de arena.</p></div></div></div>
-          <div class="plate note"><div class="in"><span class="chip">Fazenda</span><div><h3>Visitas com presente</h3><p>Receba visitas e guarde as fotos no diário.</p></div></div></div>
-          <div class="plate note"><div class="in"><span class="chip">Batalha</span><div><h3>Arena em tela cheia</h3><p>Câmera que segue o parceiro que você tocar.</p></div></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="testar" class="join">
-    <div class="wrap">
-      <div class="plate box"><div class="in">
-        <div style="position:relative;z-index:1">
-          <p class="kicker">Missão: teste fechado</p>
-          <h2>Jogue antes de <span class="grad">todo mundo</span></h2>
-          <ul class="quest">
-            <li><i aria-hidden="true"></i><span><b>Mande um e-mail</b> com a conta Google do seu celular Android.</span></li>
-            <li><i aria-hidden="true"></i><span><b>Receba o convite</b> da Google Play.</span></li>
-            <li><i aria-hidden="true"></i><span><b>Instale, jogue</b> e conte o que achou.</span></li>
-          </ul>
-          <div class="btns">
-            <a class="btn" href="mailto:tallys.roberto@hotmail.com?subject=Quero%20testar%20o%20SoulMonsters%20Bolso">Quero testar</a>
-            <a class="btn ghost" href="mailto:tallys.roberto@hotmail.com?subject=Avise-me%20no%20lan%C3%A7amento%20do%20SoulMonsters%20Bolso">Avise-me no lançamento</a>
-          </div>
-          <p style="margin-top:18px;color:var(--muted)">Ou escreva para <span class="mail">tallys.roberto@hotmail.com</span></p>
-        </div>
-        <div class="pals" aria-hidden="true">
-          <img src="img/3d/019-veuprumo-1-bebe.webp" alt="" style="left:0;top:8%;width:62%">
-          <img src="img/3d/024-velamanto-1-bebe.webp" alt="" style="right:0;bottom:4%;width:56%">
-        </div>
-      </div></div>
-    </div>
-  </section>
+  <section id="testar" class="invitation section-pad"><div class="wrap invitation-layout"><div class="invitation-art"><img src="img/mon-rabbito-velocista-relampago.webp" width="384" height="384" alt="Velocista Relâmpago em pose de batalha" loading="lazy"></div><div><p class="eyebrow">Soulmonsters Bolso · Teste fechado</p><h2>Seu time começa<br><span>com você.</span></h2><p>Quer participar do teste para Android? Envie a conta Google usada no seu aparelho. O convite para instalar chega pela Google Play.</p><a class="button primary" href="mailto:tallys.roberto@hotmail.com?subject=Quero%20participar%20do%20teste%20Soulmonsters%20Bolso&body=Ol%C3%A1!%20Quero%20participar%20do%20teste%20fechado.%0AConta%20Google%20do%20meu%20Android%3A%20">Solicitar convite por e-mail <span aria-hidden="true">↗</span></a><p class="email-fallback">Você também pode escrever para<br><a href="mailto:tallys.roberto@hotmail.com">tallys.roberto@hotmail.com</a></p><div class="test-facts"><span>Android</span><span>Sem anúncios</span><span>Sem compras no jogo</span></div></div></div></section>
 </main>
-
-<footer>
-  <div class="circuit" aria-hidden="true"></div>
-  <div class="wrap foot">
-    <div class="brand-col">
-      <img src="img/logo.webp" alt="SoulMonsters" width="460" height="144">
-      <p>SoulMonsters Bolso: o bichinho virtual de batalha onde seu monstro mora no seu celular.</p>
-    </div>
-    <div>
-      <h4>Jogo</h4>
-      <ul><li><a href="index.html#trailer">Trailer</a></li><li><a href="index.html#jogo">Como se joga</a></li><li><a href="index.html#arenas">Arenas</a></li><li><a href="index.html#monstros">Monstros</a></li></ul>
-    </div>
-    <div>
-      <h4>Jogadores</h4>
-      <ul><li><a href="index.html#testar">Teste fechado</a></li><li><a href="index.html#novidades">Novidades</a></li><li><a href="suporte.html">Suporte</a></li><li><a href="privacidade.html">Privacidade</a></li></ul>
-    </div>
-    <div>
-      <h4>Marca</h4>
-      <ul><li><a href="institucional/">SoulMonsters</a></li><li><a href="institucional/#imprensa">Imprensa</a></li><li><a href="mailto:tallys.roberto@hotmail.com">Contato</a></li></ul>
-    </div>
-  </div>
-  <img class="foot-peek" src="img/3d/029-seivastro-2-crianca.webp" alt="" aria-hidden="true">
-  <div class="legal">
-    <div class="wrap"><span>© 2026 SoulMonsters · Tallys Roberto de Carvalho Pinto</span><span>Android · v0.5</span></div>
-  </div>
-</footer>
-
-<script src="main.js"></script>
-</body>
-</html>
+<footer><div class="wrap footer-main"><a class="footer-logo" href="index.html" aria-label="Soulmonsters, início"><img src="img/soulmonsters-marca.svg" width="2172" height="724" alt="Soulmonsters"></a><div><p>Um universo de criaturas. Uma história com você.</p><nav aria-label="Informações"><a href="institucional/">A franquia</a><a href="institucional/#imprensa">Imprensa</a><a href="suporte.html">Suporte</a><a href="privacidade.html">Privacidade</a></nav></div></div><div class="wrap footer-legal"><span>© 2026 Soulmonsters · Tallys Roberto de Carvalho Pinto</span><span>Bolso · Android · v0.5</span></div></footer>
+<dialog class="soul-file" id="soul-file" aria-labelledby="file-name"><button class="file-close" type="button" aria-label="Fechar ficha">Fechar <span aria-hidden="true">×</span></button><div id="file-content"></div></dialog>
+<script src="souldex-data.js"></script><script src="main.js"></script><script src="vinculo.js"></script><script src="universe.js"></script><script src="episodio.js"></script>
+</body></html>

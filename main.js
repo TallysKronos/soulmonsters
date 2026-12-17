@@ -41,32 +41,4 @@
     });
   }
 
-  // Dex: dois adultos de cada elemento, em cartões com a cor do elemento.
-  var mons = [
-    ["auriflama", "Auriflama", "fogo", "Fogo"], ["cidraco", "Cidraco", "fogo", "Fogo"],
-    ["marevia", "Marévia", "agua", "Água"], ["lacustrel", "Lacustrel", "agua", "Água"],
-    ["guaravento", "Guaravento", "vento", "Vento"], ["azultor", "Azultor", "vento", "Vento"],
-    ["raisoberano", "Raisoberano", "eletrico", "Elétrico"], ["rabbito-velocista-relampago", "Velocista Relâmpago", "eletrico", "Elétrico"],
-    ["geordraco", "Geordraco", "terra", "Terra"], ["caimbira-memoria", "Caimbira", "terra", "Terra"],
-    ["alvaneve", "Alvaneve", "gelo", "Gelo"], ["glacerol", "Glacerol", "gelo", "Gelo"],
-    ["capimansa", "Capimansa", "natureza", "Natureza"], ["verdestrama", "Verdestrama", "natureza", "Natureza"],
-    ["lupregente", "Lupregente", "sombra", "Sombra"], ["chaspiral-imperial", "Chaspiral Imperial", "sombra", "Sombra"],
-    ["solguarda", "Solguarda", "luz", "Luz"], ["tecelao-da-aurora", "Tecelão da Aurora", "luz", "Luz"]
-  ];
-  var dex = document.getElementById("dex");
-  if (dex) {
-    dex.innerHTML = mons.map(function (m) {
-      return '<div class="card" data-el="' + m[2] + '" style="--c:var(--el-' + m[2] + ')"><div class="face">' +
-        '<div class="top-row"><span>Dex</span><span>Adulto</span></div>' +
-        '<img src="img/mon-' + m[0] + '.webp" alt="' + m[1] + ', elemento ' + m[3] + '" loading="lazy">' +
-        "<b>" + m[1] + "</b><small>" + m[3] + "</small></div></div>";
-    }).join("");
-    var cards = Array.prototype.slice.call(dex.children);
-    document.querySelectorAll(".filters button").forEach(function (b, _, all) {
-      b.addEventListener("click", function () {
-        all.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
-        cards.forEach(function (c) { c.hidden = b.dataset.el !== "todos" && c.dataset.el !== b.dataset.el; });
-      });
-    });
-  }
 })();
